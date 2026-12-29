@@ -2,6 +2,8 @@ module github.com/blazium-games/blazium-turn
 
 go 1.24.0
 
+toolchain go1.26.12
+
 require github.com/pion/turn/v4 v4.1.4
 
 require (
